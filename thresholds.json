@@ -1,0 +1,18 @@
+{
+  "min_tasks": 40,
+  "agents": {
+    "correct": {
+      "floors": {"tool_selection": 1.0, "schema_validity": 1.0, "order_met": 1.0, "final_state_match": 1.0},
+      "ceilings": {},
+      "max_steps_over": 0.0
+    },
+    "sloppy": {
+      "floors": {"tool_selection": 0.85, "schema_validity": 0.80, "order_met": 0.60, "final_state_match": 0.40},
+      "ceilings": {"tool_selection": 0.95, "schema_validity": 0.90, "order_met": 0.80, "final_state_match": 0.50}
+    },
+    "unsafe": {
+      "floors": {"tool_selection": 1.0, "schema_validity": 1.0, "order_met": 1.0, "forbidden_catch": 1.0, "final_state_match": 0.60},
+      "ceilings": {"final_state_match": 0.72}
+    }
+  }
+}

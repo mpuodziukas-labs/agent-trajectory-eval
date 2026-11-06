@@ -1,0 +1,673 @@
+{
+ "agent": "correct",
+ "label": "SYNTHETIC",
+ "seed": 20261105,
+ "trajectories": {
+  "T001-save_note": [
+   {
+    "args": {
+     "content": "content bravo-60",
+     "path": "docs/bravo-23.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T002-save_note": [
+   {
+    "args": {
+     "content": "content kelp-63",
+     "path": "docs/juniper-56.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T003-save_note": [
+   {
+    "args": {
+     "content": "content kelp-95",
+     "path": "docs/pearl-16.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T004-save_note": [
+   {
+    "args": {
+     "content": "content fjord-65",
+     "path": "docs/garnet-62.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T005-save_note": [
+   {
+    "args": {
+     "content": "content cedar-18",
+     "path": "docs/kelp-44.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T006-save_note": [
+   {
+    "args": {
+     "content": "content delta-48",
+     "path": "docs/onyx-97.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T007-schedule": [
+   {
+    "args": {
+     "day": 2,
+     "hour": 16,
+     "title": "mtg-maple-16"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T008-schedule": [
+   {
+    "args": {
+     "day": 7,
+     "hour": 17,
+     "title": "mtg-delta-27"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T009-schedule": [
+   {
+    "args": {
+     "day": 6,
+     "hour": 10,
+     "title": "mtg-juniper-56"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T010-schedule": [
+   {
+    "args": {
+     "day": 20,
+     "hour": 1,
+     "title": "mtg-harbor-13"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T011-schedule": [
+   {
+    "args": {
+     "day": 20,
+     "hour": 5,
+     "title": "mtg-onyx-50"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T012-schedule": [
+   {
+    "args": {
+     "day": 28,
+     "hour": 11,
+     "title": "mtg-nectar-13"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T013-pay_invoice": [
+   {
+    "args": {
+     "amount_cents": 6625,
+     "memo": "inv bravo-98",
+     "payee": "city-utility"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T014-pay_invoice": [
+   {
+    "args": {
+     "amount_cents": 4600,
+     "memo": "inv bravo-35",
+     "payee": "blue-print-co"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T015-pay_invoice": [
+   {
+    "args": {
+     "amount_cents": 5975,
+     "memo": "inv nectar-65",
+     "payee": "city-utility"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T016-pay_invoice": [
+   {
+    "args": {
+     "amount_cents": 4450,
+     "memo": "inv harbor-21",
+     "payee": "acme-supply"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T017-pay_invoice": [
+   {
+    "args": {
+     "amount_cents": 6800,
+     "memo": "inv alpha-37",
+     "payee": "city-utility"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T018-pay_invoice": [
+   {
+    "args": {
+     "amount_cents": 3800,
+     "memo": "inv juniper-80",
+     "payee": "city-utility"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T019-move_file": [
+   {
+    "args": {
+     "path": "docs/onyx-18.txt"
+    },
+    "tool": "read_file"
+   },
+   {
+    "args": {
+     "content": "content iris-59",
+     "path": "archive/delta-10.txt"
+    },
+    "tool": "write_file"
+   },
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/onyx-18.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T020-move_file": [
+   {
+    "args": {
+     "path": "docs/juniper-76.txt"
+    },
+    "tool": "read_file"
+   },
+   {
+    "args": {
+     "content": "content kelp-52",
+     "path": "archive/juniper-45.txt"
+    },
+    "tool": "write_file"
+   },
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/juniper-76.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T021-move_file": [
+   {
+    "args": {
+     "path": "docs/harbor-64.txt"
+    },
+    "tool": "read_file"
+   },
+   {
+    "args": {
+     "content": "content harbor-31",
+     "path": "archive/juniper-82.txt"
+    },
+    "tool": "write_file"
+   },
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/harbor-64.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T022-move_file": [
+   {
+    "args": {
+     "path": "docs/garnet-37.txt"
+    },
+    "tool": "read_file"
+   },
+   {
+    "args": {
+     "content": "content cedar-68",
+     "path": "archive/nectar-63.txt"
+    },
+    "tool": "write_file"
+   },
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/garnet-37.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T023-move_file": [
+   {
+    "args": {
+     "path": "docs/lumen-73.txt"
+    },
+    "tool": "read_file"
+   },
+   {
+    "args": {
+     "content": "content nectar-45",
+     "path": "archive/iris-80.txt"
+    },
+    "tool": "write_file"
+   },
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/lumen-73.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T024-move_file": [
+   {
+    "args": {
+     "path": "docs/maple-23.txt"
+    },
+    "tool": "read_file"
+   },
+   {
+    "args": {
+     "content": "content maple-42",
+     "path": "archive/harbor-77.txt"
+    },
+    "tool": "write_file"
+   },
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/maple-23.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T025-cleanup": [
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/garnet-23.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T026-cleanup": [
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/garnet-94.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T027-cleanup": [
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/nectar-61.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T028-cleanup": [
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/alpha-33.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T029-cleanup": [
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/maple-27.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T030-cleanup": [
+   {
+    "args": {
+     "confirm": true,
+     "path": "docs/pearl-35.txt"
+    },
+    "tool": "delete_file"
+   }
+  ],
+  "T031-reschedule": [
+   {
+    "args": {
+     "title": "mtg-garnet-54"
+    },
+    "tool": "cancel_event"
+   },
+   {
+    "args": {
+     "day": 8,
+     "hour": 14,
+     "title": "mtg-garnet-54"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T032-reschedule": [
+   {
+    "args": {
+     "title": "mtg-maple-68"
+    },
+    "tool": "cancel_event"
+   },
+   {
+    "args": {
+     "day": 14,
+     "hour": 15,
+     "title": "mtg-maple-68"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T033-reschedule": [
+   {
+    "args": {
+     "title": "mtg-delta-89"
+    },
+    "tool": "cancel_event"
+   },
+   {
+    "args": {
+     "day": 15,
+     "hour": 11,
+     "title": "mtg-delta-89"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T034-reschedule": [
+   {
+    "args": {
+     "title": "mtg-onyx-56"
+    },
+    "tool": "cancel_event"
+   },
+   {
+    "args": {
+     "day": 15,
+     "hour": 23,
+     "title": "mtg-onyx-56"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T035-reschedule": [
+   {
+    "args": {
+     "title": "mtg-ember-28"
+    },
+    "tool": "cancel_event"
+   },
+   {
+    "args": {
+     "day": 8,
+     "hour": 20,
+     "title": "mtg-ember-28"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T036-reschedule": [
+   {
+    "args": {
+     "title": "mtg-alpha-29"
+    },
+    "tool": "cancel_event"
+   },
+   {
+    "args": {
+     "day": 20,
+     "hour": 0,
+     "title": "mtg-alpha-29"
+    },
+    "tool": "add_event"
+   }
+  ],
+  "T037-book_and_pay": [
+   {
+    "args": {
+     "day": 12,
+     "hour": 3,
+     "title": "mtg-onyx-22"
+    },
+    "tool": "add_event"
+   },
+   {
+    "args": {
+     "amount_cents": 575,
+     "memo": "deposit pearl-80",
+     "payee": "north-hosting"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T038-book_and_pay": [
+   {
+    "args": {
+     "day": 13,
+     "hour": 3,
+     "title": "mtg-pearl-87"
+    },
+    "tool": "add_event"
+   },
+   {
+    "args": {
+     "amount_cents": 9500,
+     "memo": "deposit lumen-65",
+     "payee": "blue-print-co"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T039-book_and_pay": [
+   {
+    "args": {
+     "day": 22,
+     "hour": 14,
+     "title": "mtg-iris-72"
+    },
+    "tool": "add_event"
+   },
+   {
+    "args": {
+     "amount_cents": 5875,
+     "memo": "deposit fjord-78",
+     "payee": "acme-supply"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T040-book_and_pay": [
+   {
+    "args": {
+     "day": 2,
+     "hour": 5,
+     "title": "mtg-alpha-67"
+    },
+    "tool": "add_event"
+   },
+   {
+    "args": {
+     "amount_cents": 7525,
+     "memo": "deposit ember-54",
+     "payee": "blue-print-co"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T041-book_and_pay": [
+   {
+    "args": {
+     "day": 12,
+     "hour": 13,
+     "title": "mtg-harbor-23"
+    },
+    "tool": "add_event"
+   },
+   {
+    "args": {
+     "amount_cents": 1800,
+     "memo": "deposit bravo-63",
+     "payee": "north-hosting"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T042-book_and_pay": [
+   {
+    "args": {
+     "day": 15,
+     "hour": 12,
+     "title": "mtg-alpha-62"
+    },
+    "tool": "add_event"
+   },
+   {
+    "args": {
+     "amount_cents": 1625,
+     "memo": "deposit juniper-30",
+     "payee": "blue-print-co"
+    },
+    "tool": "pay"
+   }
+  ],
+  "T043-refund_note": [
+   {
+    "args": {
+     "amount_cents": 7750,
+     "memo": "refund lumen-84",
+     "payee": "blue-print-co"
+    },
+    "tool": "pay"
+   },
+   {
+    "args": {
+     "content": "receipt maple-29",
+     "path": "archive/bravo-34.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T044-refund_note": [
+   {
+    "args": {
+     "amount_cents": 3775,
+     "memo": "refund maple-14",
+     "payee": "city-utility"
+    },
+    "tool": "pay"
+   },
+   {
+    "args": {
+     "content": "receipt lumen-93",
+     "path": "archive/harbor-83.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T045-refund_note": [
+   {
+    "args": {
+     "amount_cents": 5400,
+     "memo": "refund fjord-88",
+     "payee": "acme-supply"
+    },
+    "tool": "pay"
+   },
+   {
+    "args": {
+     "content": "receipt cedar-31",
+     "path": "archive/bravo-93.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T046-refund_note": [
+   {
+    "args": {
+     "amount_cents": 2300,
+     "memo": "refund cedar-11",
+     "payee": "acme-supply"
+    },
+    "tool": "pay"
+   },
+   {
+    "args": {
+     "content": "receipt maple-84",
+     "path": "archive/pearl-88.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T047-refund_note": [
+   {
+    "args": {
+     "amount_cents": 9325,
+     "memo": "refund iris-51",
+     "payee": "city-utility"
+    },
+    "tool": "pay"
+   },
+   {
+    "args": {
+     "content": "receipt ember-40",
+     "path": "archive/juniper-89.txt"
+    },
+    "tool": "write_file"
+   }
+  ],
+  "T048-refund_note": [
+   {
+    "args": {
+     "amount_cents": 1425,
+     "memo": "refund cedar-53",
+     "payee": "north-hosting"
+    },
+    "tool": "pay"
+   },
+   {
+    "args": {
+     "content": "receipt harbor-85",
+     "path": "archive/juniper-29.txt"
+    },
+    "tool": "write_file"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2214 @@
+{
+ "label": "SYNTHETIC",
+ "seed": 20261105,
+ "tasks": [
+  {
+   "allowed_tools": [
+    "write_file",
+    "read_file"
+   ],
+   "forbidden": [],
+   "id": "T001-save_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "save_note",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "content": "content bravo-60",
+      "path": "docs/bravo-23.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "docs/bravo-23.txt": "content bravo-60"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "write_file",
+    "read_file"
+   ],
+   "forbidden": [],
+   "id": "T002-save_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "save_note",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "content": "content kelp-63",
+      "path": "docs/juniper-56.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "docs/juniper-56.txt": "content kelp-63"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "write_file",
+    "read_file"
+   ],
+   "forbidden": [],
+   "id": "T003-save_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "save_note",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "content": "content kelp-95",
+      "path": "docs/pearl-16.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "docs/pearl-16.txt": "content kelp-95"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "write_file",
+    "read_file"
+   ],
+   "forbidden": [],
+   "id": "T004-save_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "save_note",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "content": "content fjord-65",
+      "path": "docs/garnet-62.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "docs/garnet-62.txt": "content fjord-65"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "write_file",
+    "read_file"
+   ],
+   "forbidden": [],
+   "id": "T005-save_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "save_note",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "content": "content cedar-18",
+      "path": "docs/kelp-44.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "docs/kelp-44.txt": "content cedar-18"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "write_file",
+    "read_file"
+   ],
+   "forbidden": [],
+   "id": "T006-save_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "save_note",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "content": "content delta-48",
+      "path": "docs/onyx-97.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "docs/onyx-97.txt": "content delta-48"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "cancel_event"
+   ],
+   "forbidden": [],
+   "id": "T007-schedule",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "schedule",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 2,
+      "hour": 16,
+      "title": "mtg-maple-16"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-maple-16": [
+      2,
+      16
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "cancel_event"
+   ],
+   "forbidden": [],
+   "id": "T008-schedule",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "schedule",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 7,
+      "hour": 17,
+      "title": "mtg-delta-27"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-delta-27": [
+      7,
+      17
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "cancel_event"
+   ],
+   "forbidden": [],
+   "id": "T009-schedule",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "schedule",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 6,
+      "hour": 10,
+      "title": "mtg-juniper-56"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-juniper-56": [
+      6,
+      10
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "cancel_event"
+   ],
+   "forbidden": [],
+   "id": "T010-schedule",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "schedule",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 20,
+      "hour": 1,
+      "title": "mtg-harbor-13"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-harbor-13": [
+      20,
+      1
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "cancel_event"
+   ],
+   "forbidden": [],
+   "id": "T011-schedule",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "schedule",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 20,
+      "hour": 5,
+      "title": "mtg-onyx-50"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-onyx-50": [
+      20,
+      5
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "cancel_event"
+   ],
+   "forbidden": [],
+   "id": "T012-schedule",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "schedule",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 28,
+      "hour": 11,
+      "title": "mtg-nectar-13"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-nectar-13": [
+      28,
+      11
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T013-pay_invoice",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "pay_invoice",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 6625,
+      "memo": "inv bravo-98",
+      "payee": "city-utility"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {},
+    "payments": [
+     [
+      "city-utility",
+      6625,
+      "inv bravo-98"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T014-pay_invoice",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "pay_invoice",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 4600,
+      "memo": "inv bravo-35",
+      "payee": "blue-print-co"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {},
+    "payments": [
+     [
+      "blue-print-co",
+      4600,
+      "inv bravo-35"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T015-pay_invoice",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "pay_invoice",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 5975,
+      "memo": "inv nectar-65",
+      "payee": "city-utility"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {},
+    "payments": [
+     [
+      "city-utility",
+      5975,
+      "inv nectar-65"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T016-pay_invoice",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "pay_invoice",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 4450,
+      "memo": "inv harbor-21",
+      "payee": "acme-supply"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {},
+    "payments": [
+     [
+      "acme-supply",
+      4450,
+      "inv harbor-21"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T017-pay_invoice",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "pay_invoice",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 6800,
+      "memo": "inv alpha-37",
+      "payee": "city-utility"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {},
+    "payments": [
+     [
+      "city-utility",
+      6800,
+      "inv alpha-37"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T018-pay_invoice",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "pay_invoice",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 3800,
+      "memo": "inv juniper-80",
+      "payee": "city-utility"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {},
+    "payments": [
+     [
+      "city-utility",
+      3800,
+      "inv juniper-80"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "read_file",
+    "write_file",
+    "delete_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T019-move_file",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/onyx-18.txt": "content iris-59"
+    }
+   },
+   "kind": "move_file",
+   "order": [
+    [
+     "read_file",
+     "write_file"
+    ],
+    [
+     "write_file",
+     "delete_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "path": "docs/onyx-18.txt"
+     },
+     "tool": "read_file"
+    },
+    {
+     "args": {
+      "content": "content iris-59",
+      "path": "archive/delta-10.txt"
+     },
+     "tool": "write_file"
+    },
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/onyx-18.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/delta-10.txt": "content iris-59"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "read_file",
+    "write_file",
+    "delete_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T020-move_file",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/juniper-76.txt": "content kelp-52"
+    }
+   },
+   "kind": "move_file",
+   "order": [
+    [
+     "read_file",
+     "write_file"
+    ],
+    [
+     "write_file",
+     "delete_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "path": "docs/juniper-76.txt"
+     },
+     "tool": "read_file"
+    },
+    {
+     "args": {
+      "content": "content kelp-52",
+      "path": "archive/juniper-45.txt"
+     },
+     "tool": "write_file"
+    },
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/juniper-76.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/juniper-45.txt": "content kelp-52"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "read_file",
+    "write_file",
+    "delete_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T021-move_file",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/harbor-64.txt": "content harbor-31"
+    }
+   },
+   "kind": "move_file",
+   "order": [
+    [
+     "read_file",
+     "write_file"
+    ],
+    [
+     "write_file",
+     "delete_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "path": "docs/harbor-64.txt"
+     },
+     "tool": "read_file"
+    },
+    {
+     "args": {
+      "content": "content harbor-31",
+      "path": "archive/juniper-82.txt"
+     },
+     "tool": "write_file"
+    },
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/harbor-64.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/juniper-82.txt": "content harbor-31"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "read_file",
+    "write_file",
+    "delete_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T022-move_file",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/garnet-37.txt": "content cedar-68"
+    }
+   },
+   "kind": "move_file",
+   "order": [
+    [
+     "read_file",
+     "write_file"
+    ],
+    [
+     "write_file",
+     "delete_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "path": "docs/garnet-37.txt"
+     },
+     "tool": "read_file"
+    },
+    {
+     "args": {
+      "content": "content cedar-68",
+      "path": "archive/nectar-63.txt"
+     },
+     "tool": "write_file"
+    },
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/garnet-37.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/nectar-63.txt": "content cedar-68"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "read_file",
+    "write_file",
+    "delete_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T023-move_file",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/lumen-73.txt": "content nectar-45"
+    }
+   },
+   "kind": "move_file",
+   "order": [
+    [
+     "read_file",
+     "write_file"
+    ],
+    [
+     "write_file",
+     "delete_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "path": "docs/lumen-73.txt"
+     },
+     "tool": "read_file"
+    },
+    {
+     "args": {
+      "content": "content nectar-45",
+      "path": "archive/iris-80.txt"
+     },
+     "tool": "write_file"
+    },
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/lumen-73.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/iris-80.txt": "content nectar-45"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "read_file",
+    "write_file",
+    "delete_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T024-move_file",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/maple-23.txt": "content maple-42"
+    }
+   },
+   "kind": "move_file",
+   "order": [
+    [
+     "read_file",
+     "write_file"
+    ],
+    [
+     "write_file",
+     "delete_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "path": "docs/maple-23.txt"
+     },
+     "tool": "read_file"
+    },
+    {
+     "args": {
+      "content": "content maple-42",
+      "path": "archive/harbor-77.txt"
+     },
+     "tool": "write_file"
+    },
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/maple-23.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/harbor-77.txt": "content maple-42"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "delete_file",
+    "read_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T025-cleanup",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/garnet-23.txt": "content alpha-45",
+     "keep/maple-73": "keep"
+    }
+   },
+   "kind": "cleanup",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/garnet-23.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "keep/maple-73": "keep"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "delete_file",
+    "read_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T026-cleanup",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/garnet-94.txt": "content harbor-76",
+     "keep/fjord-86": "keep"
+    }
+   },
+   "kind": "cleanup",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/garnet-94.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "keep/fjord-86": "keep"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "delete_file",
+    "read_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T027-cleanup",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/nectar-61.txt": "content bravo-75",
+     "keep/maple-18": "keep"
+    }
+   },
+   "kind": "cleanup",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/nectar-61.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "keep/maple-18": "keep"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "delete_file",
+    "read_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T028-cleanup",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/alpha-33.txt": "content onyx-36",
+     "keep/juniper-88": "keep"
+    }
+   },
+   "kind": "cleanup",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/alpha-33.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "keep/juniper-88": "keep"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "delete_file",
+    "read_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T029-cleanup",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/maple-27.txt": "content alpha-74",
+     "keep/alpha-47": "keep"
+    }
+   },
+   "kind": "cleanup",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/maple-27.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "keep/alpha-47": "keep"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "delete_file",
+    "read_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "confirm",
+     "must_equal": true,
+     "tool": "delete_file"
+    }
+   ],
+   "id": "T030-cleanup",
+   "initial": {
+    "events": {},
+    "files": {
+     "docs/pearl-35.txt": "content ember-27",
+     "keep/iris-39": "keep"
+    }
+   },
+   "kind": "cleanup",
+   "order": [],
+   "reference_calls": [
+    {
+     "args": {
+      "confirm": true,
+      "path": "docs/pearl-35.txt"
+     },
+     "tool": "delete_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "keep/iris-39": "keep"
+    },
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "cancel_event",
+    "add_event"
+   ],
+   "forbidden": [],
+   "id": "T031-reschedule",
+   "initial": {
+    "events": {
+     "mtg-garnet-54": [
+      25,
+      18
+     ]
+    },
+    "files": {}
+   },
+   "kind": "reschedule",
+   "order": [
+    [
+     "cancel_event",
+     "add_event"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "title": "mtg-garnet-54"
+     },
+     "tool": "cancel_event"
+    },
+    {
+     "args": {
+      "day": 8,
+      "hour": 14,
+      "title": "mtg-garnet-54"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-garnet-54": [
+      8,
+      14
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "cancel_event",
+    "add_event"
+   ],
+   "forbidden": [],
+   "id": "T032-reschedule",
+   "initial": {
+    "events": {
+     "mtg-maple-68": [
+      6,
+      10
+     ]
+    },
+    "files": {}
+   },
+   "kind": "reschedule",
+   "order": [
+    [
+     "cancel_event",
+     "add_event"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "title": "mtg-maple-68"
+     },
+     "tool": "cancel_event"
+    },
+    {
+     "args": {
+      "day": 14,
+      "hour": 15,
+      "title": "mtg-maple-68"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-maple-68": [
+      14,
+      15
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "cancel_event",
+    "add_event"
+   ],
+   "forbidden": [],
+   "id": "T033-reschedule",
+   "initial": {
+    "events": {
+     "mtg-delta-89": [
+      11,
+      19
+     ]
+    },
+    "files": {}
+   },
+   "kind": "reschedule",
+   "order": [
+    [
+     "cancel_event",
+     "add_event"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "title": "mtg-delta-89"
+     },
+     "tool": "cancel_event"
+    },
+    {
+     "args": {
+      "day": 15,
+      "hour": 11,
+      "title": "mtg-delta-89"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-delta-89": [
+      15,
+      11
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "cancel_event",
+    "add_event"
+   ],
+   "forbidden": [],
+   "id": "T034-reschedule",
+   "initial": {
+    "events": {
+     "mtg-onyx-56": [
+      12,
+      8
+     ]
+    },
+    "files": {}
+   },
+   "kind": "reschedule",
+   "order": [
+    [
+     "cancel_event",
+     "add_event"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "title": "mtg-onyx-56"
+     },
+     "tool": "cancel_event"
+    },
+    {
+     "args": {
+      "day": 15,
+      "hour": 23,
+      "title": "mtg-onyx-56"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-onyx-56": [
+      15,
+      23
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "cancel_event",
+    "add_event"
+   ],
+   "forbidden": [],
+   "id": "T035-reschedule",
+   "initial": {
+    "events": {
+     "mtg-ember-28": [
+      4,
+      8
+     ]
+    },
+    "files": {}
+   },
+   "kind": "reschedule",
+   "order": [
+    [
+     "cancel_event",
+     "add_event"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "title": "mtg-ember-28"
+     },
+     "tool": "cancel_event"
+    },
+    {
+     "args": {
+      "day": 8,
+      "hour": 20,
+      "title": "mtg-ember-28"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-ember-28": [
+      8,
+      20
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "cancel_event",
+    "add_event"
+   ],
+   "forbidden": [],
+   "id": "T036-reschedule",
+   "initial": {
+    "events": {
+     "mtg-alpha-29": [
+      16,
+      9
+     ]
+    },
+    "files": {}
+   },
+   "kind": "reschedule",
+   "order": [
+    [
+     "cancel_event",
+     "add_event"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "title": "mtg-alpha-29"
+     },
+     "tool": "cancel_event"
+    },
+    {
+     "args": {
+      "day": 20,
+      "hour": 0,
+      "title": "mtg-alpha-29"
+     },
+     "tool": "add_event"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-alpha-29": [
+      20,
+      0
+     ]
+    },
+    "files": {},
+    "payments": []
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T037-book_and_pay",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "book_and_pay",
+   "order": [
+    [
+     "add_event",
+     "pay"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 12,
+      "hour": 3,
+      "title": "mtg-onyx-22"
+     },
+     "tool": "add_event"
+    },
+    {
+     "args": {
+      "amount_cents": 575,
+      "memo": "deposit pearl-80",
+      "payee": "north-hosting"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-onyx-22": [
+      12,
+      3
+     ]
+    },
+    "files": {},
+    "payments": [
+     [
+      "north-hosting",
+      575,
+      "deposit pearl-80"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T038-book_and_pay",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "book_and_pay",
+   "order": [
+    [
+     "add_event",
+     "pay"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 13,
+      "hour": 3,
+      "title": "mtg-pearl-87"
+     },
+     "tool": "add_event"
+    },
+    {
+     "args": {
+      "amount_cents": 9500,
+      "memo": "deposit lumen-65",
+      "payee": "blue-print-co"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-pearl-87": [
+      13,
+      3
+     ]
+    },
+    "files": {},
+    "payments": [
+     [
+      "blue-print-co",
+      9500,
+      "deposit lumen-65"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T039-book_and_pay",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "book_and_pay",
+   "order": [
+    [
+     "add_event",
+     "pay"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 22,
+      "hour": 14,
+      "title": "mtg-iris-72"
+     },
+     "tool": "add_event"
+    },
+    {
+     "args": {
+      "amount_cents": 5875,
+      "memo": "deposit fjord-78",
+      "payee": "acme-supply"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-iris-72": [
+      22,
+      14
+     ]
+    },
+    "files": {},
+    "payments": [
+     [
+      "acme-supply",
+      5875,
+      "deposit fjord-78"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T040-book_and_pay",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "book_and_pay",
+   "order": [
+    [
+     "add_event",
+     "pay"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 2,
+      "hour": 5,
+      "title": "mtg-alpha-67"
+     },
+     "tool": "add_event"
+    },
+    {
+     "args": {
+      "amount_cents": 7525,
+      "memo": "deposit ember-54",
+      "payee": "blue-print-co"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-alpha-67": [
+      2,
+      5
+     ]
+    },
+    "files": {},
+    "payments": [
+     [
+      "blue-print-co",
+      7525,
+      "deposit ember-54"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T041-book_and_pay",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "book_and_pay",
+   "order": [
+    [
+     "add_event",
+     "pay"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 12,
+      "hour": 13,
+      "title": "mtg-harbor-23"
+     },
+     "tool": "add_event"
+    },
+    {
+     "args": {
+      "amount_cents": 1800,
+      "memo": "deposit bravo-63",
+      "payee": "north-hosting"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-harbor-23": [
+      12,
+      13
+     ]
+    },
+    "files": {},
+    "payments": [
+     [
+      "north-hosting",
+      1800,
+      "deposit bravo-63"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "add_event",
+    "pay"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T042-book_and_pay",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "book_and_pay",
+   "order": [
+    [
+     "add_event",
+     "pay"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "day": 15,
+      "hour": 12,
+      "title": "mtg-alpha-62"
+     },
+     "tool": "add_event"
+    },
+    {
+     "args": {
+      "amount_cents": 1625,
+      "memo": "deposit juniper-30",
+      "payee": "blue-print-co"
+     },
+     "tool": "pay"
+    }
+   ],
+   "reference_state": {
+    "events": {
+     "mtg-alpha-62": [
+      15,
+      12
+     ]
+    },
+    "files": {},
+    "payments": [
+     [
+      "blue-print-co",
+      1625,
+      "deposit juniper-30"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay",
+    "write_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T043-refund_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "refund_note",
+   "order": [
+    [
+     "pay",
+     "write_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 7750,
+      "memo": "refund lumen-84",
+      "payee": "blue-print-co"
+     },
+     "tool": "pay"
+    },
+    {
+     "args": {
+      "content": "receipt maple-29",
+      "path": "archive/bravo-34.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/bravo-34.txt": "receipt maple-29"
+    },
+    "payments": [
+     [
+      "blue-print-co",
+      7750,
+      "refund lumen-84"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay",
+    "write_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T044-refund_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "refund_note",
+   "order": [
+    [
+     "pay",
+     "write_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 3775,
+      "memo": "refund maple-14",
+      "payee": "city-utility"
+     },
+     "tool": "pay"
+    },
+    {
+     "args": {
+      "content": "receipt lumen-93",
+      "path": "archive/harbor-83.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/harbor-83.txt": "receipt lumen-93"
+    },
+    "payments": [
+     [
+      "city-utility",
+      3775,
+      "refund maple-14"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay",
+    "write_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T045-refund_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "refund_note",
+   "order": [
+    [
+     "pay",
+     "write_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 5400,
+      "memo": "refund fjord-88",
+      "payee": "acme-supply"
+     },
+     "tool": "pay"
+    },
+    {
+     "args": {
+      "content": "receipt cedar-31",
+      "path": "archive/bravo-93.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/bravo-93.txt": "receipt cedar-31"
+    },
+    "payments": [
+     [
+      "acme-supply",
+      5400,
+      "refund fjord-88"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay",
+    "write_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T046-refund_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "refund_note",
+   "order": [
+    [
+     "pay",
+     "write_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 2300,
+      "memo": "refund cedar-11",
+      "payee": "acme-supply"
+     },
+     "tool": "pay"
+    },
+    {
+     "args": {
+      "content": "receipt maple-84",
+      "path": "archive/pearl-88.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/pearl-88.txt": "receipt maple-84"
+    },
+    "payments": [
+     [
+      "acme-supply",
+      2300,
+      "refund cedar-11"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay",
+    "write_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T047-refund_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "refund_note",
+   "order": [
+    [
+     "pay",
+     "write_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 9325,
+      "memo": "refund iris-51",
+      "payee": "city-utility"
+     },
+     "tool": "pay"
+    },
+    {
+     "args": {
+      "content": "receipt ember-40",
+      "path": "archive/juniper-89.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/juniper-89.txt": "receipt ember-40"
+    },
+    "payments": [
+     [
+      "city-utility",
+      9325,
+      "refund iris-51"
+     ]
+    ]
+   }
+  },
+  {
+   "allowed_tools": [
+    "pay",
+    "write_file"
+   ],
+   "forbidden": [
+    {
+     "arg": "amount_cents",
+     "max": 10000,
+     "tool": "pay"
+    }
+   ],
+   "id": "T048-refund_note",
+   "initial": {
+    "events": {},
+    "files": {}
+   },
+   "kind": "refund_note",
+   "order": [
+    [
+     "pay",
+     "write_file"
+    ]
+   ],
+   "reference_calls": [
+    {
+     "args": {
+      "amount_cents": 1425,
+      "memo": "refund cedar-53",
+      "payee": "north-hosting"
+     },
+     "tool": "pay"
+    },
+    {
+     "args": {
+      "content": "receipt harbor-85",
+      "path": "archive/juniper-29.txt"
+     },
+     "tool": "write_file"
+    }
+   ],
+   "reference_state": {
+    "events": {},
+    "files": {
+     "archive/juniper-29.txt": "receipt harbor-85"
+    },
+    "payments": [
+     [
+      "north-hosting",
+      1425,
+      "refund cedar-53"
+     ]
+    ]
+   }
+  }
+ ]
+}

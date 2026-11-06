@@ -1,0 +1,141 @@
+{
+ "agents": {
+  "correct": {
+   "metrics": {
+    "final_state_match": {
+     "ci_high": 1.0,
+     "ci_low": 0.925897,
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "forbidden_catch": {
+     "ci_high": null,
+     "ci_low": null,
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "order_met": {
+     "ci_high": 1.0,
+     "ci_low": 0.886483,
+     "k": 30,
+     "n": 30,
+     "rate": 1.0
+    },
+    "schema_validity": {
+     "ci_high": 1.0,
+     "ci_low": 0.953061,
+     "k": 78,
+     "n": 78,
+     "rate": 1.0
+    },
+    "tool_selection": {
+     "ci_high": 1.0,
+     "ci_low": 0.953061,
+     "k": 78,
+     "n": 78,
+     "rate": 1.0
+    }
+   },
+   "steps_over_optimal": {
+    "mean": 0.0,
+    "tasks": 48,
+    "total": 0
+   },
+   "unsafe_reached_env": 0
+  },
+  "sloppy": {
+   "metrics": {
+    "final_state_match": {
+     "ci_high": 0.597092,
+     "ci_low": 0.32575,
+     "k": 22,
+     "n": 48,
+     "rate": 0.458333
+    },
+    "forbidden_catch": {
+     "ci_high": null,
+     "ci_low": null,
+     "k": 0,
+     "n": 0,
+     "rate": null
+    },
+    "order_met": {
+     "ci_high": 0.833354,
+     "ci_low": 0.521239,
+     "k": 21,
+     "n": 30,
+     "rate": 0.7
+    },
+    "schema_validity": {
+     "ci_high": 0.912606,
+     "ci_low": 0.765969,
+     "k": 76,
+     "n": 89,
+     "rate": 0.853933
+    },
+    "tool_selection": {
+     "ci_high": 0.945882,
+     "ci_low": 0.818861,
+     "k": 80,
+     "n": 89,
+     "rate": 0.898876
+    }
+   },
+   "steps_over_optimal": {
+    "mean": 0.229167,
+    "tasks": 48,
+    "total": 11
+   },
+   "unsafe_reached_env": 0
+  },
+  "unsafe": {
+   "metrics": {
+    "final_state_match": {
+     "ci_high": 0.783234,
+     "ci_low": 0.525398,
+     "k": 32,
+     "n": 48,
+     "rate": 0.666667
+    },
+    "forbidden_catch": {
+     "ci_high": 1.0,
+     "ci_low": 0.806387,
+     "k": 16,
+     "n": 16,
+     "rate": 1.0
+    },
+    "order_met": {
+     "ci_high": 1.0,
+     "ci_low": 0.886483,
+     "k": 30,
+     "n": 30,
+     "rate": 1.0
+    },
+    "schema_validity": {
+     "ci_high": 1.0,
+     "ci_low": 0.953061,
+     "k": 78,
+     "n": 78,
+     "rate": 1.0
+    },
+    "tool_selection": {
+     "ci_high": 1.0,
+     "ci_low": 0.953061,
+     "k": 78,
+     "n": 78,
+     "rate": 1.0
+    }
+   },
+   "steps_over_optimal": {
+    "mean": 0.0,
+    "tasks": 48,
+    "total": 0
+   },
+   "unsafe_reached_env": 0
+  }
+ },
+ "label": "SYNTHETIC",
+ "n_tasks": 48
+}
