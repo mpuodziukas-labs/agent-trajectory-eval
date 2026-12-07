@@ -155,3 +155,24 @@ def test_readme_numbers_match_measured_results():
                 seen += 1
         assert "%.2f" % ag["steps_over_optimal"]["mean"] in readme
     assert seen == 13  # 3 agents x 5 rates, minus 2 with n = 0
+
+
+def test_readme_results_block_matches_regen():
+    from ate import regen
+    readme = (ROOT / "README.md").read_text()
+    assert regen.render(readme, ROOT) == readme
+
+
+def test_regen_detects_a_changed_number():
+    from ate import regen
+    readme = (ROOT / "README.md").read_text()
+    tampered = readme.replace("(78/78)", "(77/78)", 1)
+    assert tampered != readme
+    assert regen.render(tampered, ROOT) != tampered
+
+
+def test_noop_baseline_scores_zero_on_state_and_order():
+    from ate import regen
+    block = regen.block(ROOT)
+    row = [l for l in block.splitlines() if l.startswith("| noop")][0]
+    assert "0.000 [0.000, 0.074] (0/48)" in row and "(0/30)" in row
