@@ -103,4 +103,4 @@ make mutants   # 4 planted evaluator defects + clean control, selftest 5/5
 make regen     # rebuild results.json and the README table above
 ```
 
-`make test` needs no network and no model. Claims and the command that proves each: [SPEC.md](SPEC.md). `bash scripts/verify.sh` runs the same checks plus shellcheck and prints `GREEN`. Requires Python 3.11 or later and pytest (pinned in `requirements-dev.txt`); shellcheck only for `verify.sh`. To re-record the data: `PYTHONPATH=src python3 -P -m ate.gen` (a test checks the committed files match the seeded generator).
+`make test` needs no network and no model. Claims and the command that shows each: [SPEC.md](SPEC.md). `bash scripts/verify.sh` runs the same checks plus shellcheck and prints `GREEN`. Requires Python 3.11 or later and pytest (pinned in `requirements-dev.txt`); shellcheck only for `verify.sh`. To re-record the data: `PYTHONPATH=src python3 -P -m ate.gen` (a test checks the committed files match the seeded generator).
