@@ -20,3 +20,6 @@ mutants:
 regen:
 	$(PYTHON) -P -m ate.gate --out results.json
 	$(PYTHON) -P -m ate.regen
+
+.PHONY: selftest
+selftest: mutants  ## planted-bug run: every planted bug must be caught

@@ -10,6 +10,12 @@ Scores agent tool-use trajectories against a reference and gates on fixed thresh
 
 A team ships an agent that calls tools (files, calendar, payments). Its demo works, and nobody can say how often it picks the wrong tool, sends a malformed call, runs steps out of order or tries a payment it should not. This repo is the scoring harness for that question: it replays recorded trajectories, scores each one against a reference, and fails a build when a rate crosses a pinned threshold or when a forbidden call reaches the environment.
 
+## Quickstart
+
+```sh
+make test
+```
+
 ## What the metrics measure, and what they do not
 
 - They measure rule-checkable properties of a recorded call list: tool in the allowed set, arguments valid against a fixed schema, before/after pairs satisfied, forbidden calls blocked, final state equal to the reference, extra steps.
