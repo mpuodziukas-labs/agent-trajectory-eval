@@ -1,0 +1,4 @@
+framework	control_id	gate	title
+NIST-AI-RMF	MEASURE 2.3	tests	AI systems evaluated for trustworthy characteristics
+NIST-AI-RMF	MEASURE 2.6	gate	AI systems evaluated for trustworthy characteristics
+NIST-800-53r5	SA-11	mutants	Developer Testing and Evaluation

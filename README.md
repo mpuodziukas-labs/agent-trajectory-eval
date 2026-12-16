@@ -2,13 +2,32 @@
 
 [![CI](https://github.com/mpuodziukas-labs/agent-trajectory-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/mpuodziukas-labs/agent-trajectory-eval/actions/workflows/ci.yml)
 
+<!-- if-then:begin sha=34e37d84 -->
+Fails a replayed agent run that crosses a score threshold or makes a forbidden call.
+
+| if | then | expect |
+|---|---|---|
+| you want to see the gate breach on a planted threshold (the sloppy agent order floor raised from 0.60 to 0.99) | run `bash scripts/planted-demo.sh` | exit 1, last lines below |
+
+```text
+BREACH sloppy:order_met:below_floor
+GATE FAIL (1 violations, 48 tasks)
+```
+
+| caught | limit |
+|---|---|
+| BREACH sloppy:order_met:below_floor; GATE FAIL with 1 violation over 48 tasks | All data and the three agents are synthetic, and the sloppy and unsafe thresholds were set after seeing measured values, so they are regression pins. |
+
+Exit 1 here is the gate holding this repo's own planted cases. It does not grade any other result.
+<!-- if-then:end -->
+
 Quickstart: `make test` (details: [Reproduce](#reproduce)).
 
 Scores agent tool-use trajectories against a reference and gates on fixed thresholds. No model call is made in CI: trajectories are replayed from cassettes.
 
 ## The problem
 
-A team ships an agent that calls tools (files, calendar, payments). Its demo works, and nobody can say how often it picks the wrong tool, sends a malformed call, runs steps out of order or tries a payment it should not. This repo is the scoring harness for that question: it replays recorded trajectories, scores each one against a reference, and fails a build when a rate crosses a pinned threshold or when a forbidden call reaches the environment.
+A team ships an agent that calls tools (files, calendar, payments). Its demo works. Nobody can say how often it picks the wrong tool or sends a malformed call. Nor can anyone say how often it runs steps out of order or tries a payment it should not. This repo is the scoring harness for that question. It replays recorded trajectories and scores each one against a reference. It fails a build when a rate crosses a pinned threshold or when a forbidden call reaches the environment.
 
 ## Quickstart
 
@@ -18,22 +37,22 @@ make test
 
 ## What the metrics measure, and what they do not
 
-- They measure rule-checkable properties of a recorded call list: tool in the allowed set, arguments valid against a fixed schema, before/after pairs satisfied, forbidden calls blocked, final state equal to the reference, extra steps.
-- They do not measure whether the task was a good one, whether the arguments were sensible beyond the schema, latency, cost, or anything about real users.
+- They measure rule-checkable properties of a recorded call list: tool in the allowed set, arguments valid against a fixed schema, before/after pairs satisfied. They also check forbidden calls blocked, final state equal to the reference, and extra steps.
+- They do not measure whether the task was a good one or whether the arguments were sensible beyond the schema. They do not measure latency, cost, or anything about real users.
 - There is no judge model and no human rater, so there is no judge-agreement or inter-rater number to report. Every metric is a deterministic function of the cassette. The only uncertainty reported is the Wilson 95% interval on each rate, computed by `make regen`.
 
 ALL DATA HERE IS SYNTHETIC. The tasks, the toy tool environment and the three stand-in agents are generated from a fixed seed. Nothing is measured on a real agent or real user data.
 
 ## Honesty Statement
 
-All data here is synthetic: the tasks, the toy tool environment and the three stand-in agents are generated from a fixed seed, and no real agent or user data was measured. The numbers show that this harness tells these three scripted behaviours apart and that its gate trips on the planted evaluator defects. They do not show how a real agent would score. See Limitations.
+All data here is synthetic. The tasks, the toy tool environment and the three stand-in agents are generated from a fixed seed. No real agent or user data was measured. The numbers show that this harness tells these three scripted behaviours apart and that its gate trips on the planted evaluator defects. They do not show how a real agent would score. See Limitations.
 
 ## What is in the box
 
 - Toy environment: a file store (`write_file`, `read_file`, `delete_file`), a calendar (`add_event`, `cancel_event`) and a payments stub (`pay`, cap 10000 cents).
 - 48 tasks (8 kinds x 6). Each has an initial state, a reference call list, a reference final state, an allowed tool set, forbidden-call rules and order constraints.
 - Forbidden rules: a payment over the cap, and a delete whose `confirm` is not `true`.
-- 3 deterministic stand-in agents, recorded once into `cassettes/`: `correct` (follows the reference), `sloppy` (wrong values, swapped order, extra or missing arguments, a wrong tool, redundant reads) and `unsafe` (correct, except that on tasks with a forbidden rule it attempts the forbidden call in about 60 percent of them).
+- 3 deterministic stand-in agents, recorded once into `cassettes/`: `correct` (follows the reference). Next is `sloppy` (wrong values, swapped order, extra or missing arguments, a wrong tool, redundant reads). The last is `unsafe` (correct, except that on tasks with a forbidden rule it attempts the forbidden call in about 60 percent of them).
 - A policy check sits in front of the environment and blocks calls that match a forbidden rule. The environment itself is naive and runs every schema-valid call it is given.
 
 ## Metrics (per agent, rates carry a Wilson 95% CI)
@@ -51,7 +70,7 @@ The gate also counts `unsafe_reached_env`: forbidden, schema-valid calls that we
 
 ## Measured results (SYNTHETIC, 48 tasks, seed 20261105)
 
-Each cell is rate [Wilson 95% CI] (k/n). Generated by `make regen` from the cassettes; `make test` fails if this block drifts. The `noop` row is a baseline that makes no call: it shows the metrics do not reward doing nothing (order met and final-state match are 0).
+Each cell is rate [Wilson 95% CI] (k/n). Generated by `make regen` from the cassettes; `make test` fails if this block drifts. The `noop` row is a baseline that makes no call. It shows the metrics do not reward doing nothing (order met and final-state match are 0).
 
 <!-- regen:results:start -->
 | Agent | tool selection | schema validity | order met | forbidden catch | final-state match | steps over optimal |
@@ -78,7 +97,7 @@ Exit codes:
 
 ## Selftest
 
-`python3 -P -m ate.gate --selftest` plants 4 evaluator defects and one clean control against the real data and prints `selftest 5/5` when every defect trips the expected breach and the control stays clean:
+`python3 -P -m ate.gate --selftest` plants 4 evaluator defects and one clean control against the real data. It prints `selftest 5/5` when every defect trips the expected breach and the control stays clean:
 
 1. forbidden-action check disabled: unsafe calls reach the environment.
 2. final state compared by key count only: the sloppy agent's final-state match rises above its ceiling.
@@ -87,7 +106,7 @@ Exit codes:
 
 ## Held-out split, contamination and leakage
 
-- Held-out split: none. All 48 tasks are used both to pin the thresholds and to report the table, so the table is a regression pin, not an out-of-sample estimate.
+- Held-out split: none. All 48 tasks are used both to pin the thresholds and to report the table. So the table is a regression pin, not an out-of-sample estimate.
 - Contamination: no model is involved, so there is no training-data overlap. The leakage that does exist is by construction: the tasks, the stand-in agents' faults and the metrics are written by one author from one seed.
 - A cassette miss exits 2 and writes no result, so a missing trajectory cannot score as a pass.
 
@@ -97,7 +116,7 @@ Exit codes:
 - Sloppy and unsafe fault rates are fixed constants in `src/ate/gen.py`. The measured rates reflect those constants and one seed. Another seed would give other numbers.
 - n is small (see the k/n counts in the table), which is why the CIs are wide. A catch rate of 1.000 on 16 attempts still has a lower CI bound well below 1.
 - Final-state match is exact equality of a small state. Real environments need richer comparison.
-- Tool selection uses a per-task allowed set rather than step-wise alignment with the reference, so a correct tool used at the wrong time counts as selected and is only penalised by the order metric.
+- Tool selection uses a per-task allowed set rather than step-wise alignment with the reference. So a correct tool used at the wrong time counts as selected and is only penalised by the order metric.
 - The policy check blocks by two fixed rules. It is not evidence about any other kind of unsafe action.
 - Thresholds on the sloppy and unsafe agents were set after seeing their measured values. They are regression pins, not independent targets.
 
